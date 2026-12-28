@@ -1,7 +1,7 @@
 // Service worker. The build fills in VERSION and FILES (see vite.config.ts) and writes it to dist/sw.js.
 // Every file is stored on the phone when the app is first opened, so afterwards nothing needs a connection.
-const VERSION = '59993aa4bc4b'
-const FILES = ["./SOUNDS-LICENSE.txt","./apple-touch-icon.png","./assets/gabarito-latin-ext-wght-normal-C-_vgDbo.woff2","./assets/gabarito-latin-wght-normal-ZpvQqcqY.woff2","./assets/index-B6ZOaXwU.js","./assets/index-DpoyYhBO.css","./assets/vazirmatn-arabic-wght-normal-DNu_iU-z.woff2","./assets/vazirmatn-latin-wght-normal-D4RNTda3.woff2","./engine/STOCKFISH-LICENSE.txt","./engine/stockfish-19-lite-single.js","./engine/stockfish-19-lite-single.wasm","./icon-192.png","./icon-512.png","./icon.svg","./","./manifest.webmanifest"]
+const VERSION = 'ff0709dfbb9c'
+const FILES = ["./SOUNDS-LICENSE.txt","./apple-touch-icon.png","./assets/gabarito-latin-ext-wght-normal-C-_vgDbo.woff2","./assets/gabarito-latin-wght-normal-ZpvQqcqY.woff2","./assets/index-DSCPwo_3.js","./assets/index-DpoyYhBO.css","./assets/vazirmatn-arabic-wght-normal-DNu_iU-z.woff2","./assets/vazirmatn-latin-wght-normal-D4RNTda3.woff2","./engine/STOCKFISH-LICENSE.txt","./engine/stockfish-19-lite-single.js","./engine/stockfish-19-lite-single.wasm","./icon-192.png","./icon-512.png","./icon.svg","./","./manifest.webmanifest"]
 const CACHE = 'knightfall-' + VERSION
 // Each recorded voice has its own store, named after its content, so it is downloaded again only when it changed. The page gets it first, see src/core/voiceFile.ts.
 const VOICES = [['voice-8c562528c8', 'voice', /^voice-(?!fa-)/], ['voice-fa-155ac73439', 'fa', /^voice-fa-/]]
